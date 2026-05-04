@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --background: #f9fafb;
+  --foreground: #111827;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+mark.chat-highlight {
+  background-color: rgba(255, 200, 50, 0.45);
+  color: inherit;
+  padding: 1px 0;
+  border-radius: 2px;
+  transition: background-color 0.3s;
+}
+
+mark.chat-highlight:hover {
+  background-color: rgba(255, 180, 50, 0.7);
+}
+
+.react-pdf__Page__textContent {
+  z-index: 1;
+}
